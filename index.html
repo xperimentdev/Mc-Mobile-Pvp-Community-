@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MC Mobile Community | Staff Guidelines</title>
+  <meta name="description" content="Official Staff Guidelines for MC Mobile Community">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+    :root {
+      --green: #22c55e;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: #0a0a0a;
+      color: #e0e0e0;
+      line-height: 1.7;
+    }
+
+    .navbar {
+      background: #111;
+      padding: 18px 40px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 3px solid var(--green);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .nav-logo {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--green);
+    }
+
+    .nav-links a {
+      color: #ccc;
+      text-decoration: none;
+      margin-left: 30px;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: var(--green);
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #1a472a, #0f2a1a);
+      text-align: center;
+      padding: 80px 20px 60px;
+    }
+
+    .hero h1 {
+      font-size: 52px;
+      color: var(--green);
+    }
+
+    .hero p {
+      font-size: 24px;
+      color: #86efac;
+      margin-top: 10px;
+    }
+
+    .credits-top {
+      text-align: center;
+      padding: 15px;
+      background: #1a1a1a;
+      color: #86efac;
+      font-size: 15px;
+      border-bottom: 2px solid var(--green);
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: #161616;
+      border: 2px solid var(--green);
+      border-radius: 16px;
+      padding: 35px;
+      margin-bottom: 40px;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+    }
+
+    h2 {
+      color: var(--green);
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 3px solid var(--green);
+    }
+
+    .format-box {
+      background: #1f1f1f;
+      border: 1px solid #444;
+      border-radius: 12px;
+      padding: 25px;
+      position: relative;
+      margin: 20px 0;
+      white-space: pre-wrap;
+      font-size: 17px;
+    }
+
+    .copy-btn {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      background: var(--green);
+      color: black;
+      border: none;
+      padding: 10px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .copy-btn:hover {
+      background: #86efac;
+    }
+
+    footer {
+      text-align: center;
+      padding: 50px;
+      background: #050505;
+      border-top: 4px solid var(--green);
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-logo">MC MOBILE</div>
+    <div class="nav-links">
+      <a href="#highresults">High Results</a>
+      <a href="#tickets">Tickets</a>
+      <a href="#tests">High Tests</a>
+      <a href="#rules">Rules</a>
+    </div>
+  </nav>
+
+  <!-- Credits on Top -->
+  <div class="credits-top">
+    <strong>Credits:</strong> Made by <strong>syqoooo / mental</strong> & <strong>MainPojavCheats</strong>
+  </div>
+
+  <!-- Hero -->
+  <div class="hero">
+    <h1>Staff Guidelines</h1>
+    <p>Official Documentation for MC Mobile Community Staff Team</p>
+  </div>
+
+  <div class="container">
+
+    <div id="highresults" class="card">
+      <h2>High Results Format</h2>
+      <div class="format-box" id="high-result">
+        @username - In game username - Has Passed/Failed (tier) test - :gamemode emoji:
+        __ Failed / Passed Evaluation__
+
+        Won/lost 0-0 vs. Opponent.
+
+        @ High result
+        <button class="copy-btn" onclick="copyFormat('high-result')">Copy</button>
+      </div>
+    </div>
+
+    <div id="tickets" class="card">
+      <h2>Ticket Formats</h2>
+
+      <h3>Support Ticket</h3>
+      <div class="format-box" id="support">
+        Hi there @username,
+
+        How may I assist you today?
+        <button class="copy-btn" onclick="copyFormat('support')">Copy</button>
+      </div>
+
+      <h3>Report Ticket</h3>
+      <div class="format-box" id="report">
+        Hi there @username,
+
+        Could you provide some evidences and explain the situation?
+        <button class="copy-btn" onclick="copyFormat('report')">Copy</button>
+      </div>
+
+      <h3>Migration Ticket</h3>
+      <div class="format-box" id="migration">
+        Hi there @username,
+
+        Can you provide the results and may forward them, and prove that the account is yours?
+        <button class="copy-btn" onclick="copyFormat('migration')">Copy</button>
+      </div>
+    </div>
+
+    <div id="tests" class="card">
+      <h2>High Tests</h2>
+      <div class="format-box" id="high-test">
+        Hi there @username,
+
+        Your first opponent will be @A Lt3 for evaluation test, and then a HT3 will test you for your final test. (Ht3 testing)
+        <button class="copy-btn" onclick="copyFormat('high-test')">Copy</button>
+      </div>
+    </div>
+
+    <div id="rules" class="card">
+      <h2>Important Rules & Information</h2>
+      <ul style="font-size: 18px; padding-left: 20px; line-height: 2.2;">
+        <li>All staff members must follow the main server rules and staff rules.</li>
+        <li>Breaking rules may result in a <strong>strike</strong>.</li>
+        <li>Strikes expire after <strong>2 weeks</strong>.</li>
+        <li><strong>Stay Professional</strong> — No short forms (u, ik, omg, ong, btw, etc.) allowed in public.</li>
+        <li>All migrations are from <strong>mctiers</strong> and <strong>pvptiers</strong>.</li>
+      </ul>
+      <p><strong>Note:</strong> This guideline may be updated in the future.</p>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>&copy; MC Mobile Community • Stay Professional • Play Fair</p>
+  </footer>
+
+  <script>
+    function copyFormat(id) {
+      const element = document.getElementById(id);
+      let text = element.innerText.replace('Copy', '').trim();
+      navigator.clipboard.writeText(text).then(() => {
+        const btn = element.querySelector('.copy-btn');
+        const original = btn.textContent;
+        btn.textContent = '✅ Copied!';
+        setTimeout(() => btn.textContent = original, 1800);
+      });
+    }
+  </script>
+</body>
+  </html>
+  
